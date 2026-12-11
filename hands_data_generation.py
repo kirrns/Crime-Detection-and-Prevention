@@ -2,8 +2,6 @@ import cv2
 import mediapipe as mp
 import pandas as pd
 
-import utils.transport
-import utils.session
 cap = cv2.VideoCapture(0)
 
 mpHands = mp.solutions.hands
